@@ -36,9 +36,7 @@ public class Jugador {
     public String getnombre(){
         return nombre;
     }
-    public int getedad(){
-        return edad;
-    }
+    
     public int getnumcamisa(){
         return id;
     }

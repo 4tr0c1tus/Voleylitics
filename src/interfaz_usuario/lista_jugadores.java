@@ -45,6 +45,7 @@ public final class lista_jugadores extends javax.swing.JFrame {
         tabla.revalidate();
         tabla.repaint();
     }
+    
     public boolean verificarexistencia(int id,String inicial){
         Connection con= almacenar_graficas.conectar();
         try{

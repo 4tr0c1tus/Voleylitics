@@ -118,7 +118,7 @@ import org.jfree.data.category.DefaultCategoryDataset;
         graficabarras= new JFreeChart(prueba,radial);
         
     }
-    //desempeño tecnico libero
+    //desempeño tecnico atacante
     public void generargraficaS2(){
         DefaultCategoryDataset datos= new DefaultCategoryDataset();
         datos.setValue(dato1, prueba, "remates "+dato1+"%");
