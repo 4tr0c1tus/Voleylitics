@@ -12,13 +12,13 @@
     </editor-bookmarks>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/interfaz_usuario/tecnico_libero.java</file>
+            <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/interfaz_usuario/lista_jugadores.java</file>
             <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/planta_de_procesamiento/crud.java</file>
-            <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/interfaz_usuario/vista_jugador.java</file>
-            <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/interfaz_usuario/tecnico.java</file>
+            <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/planta_de_procesamiento/Jugador.java</file>
             <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/interfaz_usuario/inicio_usuario.java</file>
-            <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/interfaz_usuario/tecnico_armador.java</file>
-            <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/voleylitics/Voleylitics.java</file>
+            <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/planta_de_procesamiento/almacenar_graficas.java</file>
+            <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/test/planta_de_procesamiento/JugadorTest.java</file>
+            <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/test/planta_de_procesamiento/almacenar_graficasTest.java</file>
             <file>file:/C:/Users/pc/Documents/NetBeansProjects/Voleylitics/src/interfaz_usuario/principal.java</file>
         </group>
     </open-files>
